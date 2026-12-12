@@ -1,9 +1,5 @@
-# Literary personae
+# Persona registry
 
-No personae have been approved yet. A heteronym is a deliberately constructed literary identity, not an undisclosed impersonation.
+Approved personae: none.
 
-Each profile will track a stable ID, display name, literary worldview, preferred genres, prose register, narrative habits, aesthetic palette, boundaries, influences, fictional biography (clearly labeled), canonical works, and approved revisions.
-
-Persona profiles and editorial templates are MIT. Names and official catalogue association are not a grant of endorsement or identity rights.
-
-Do not assign names, biographies or publications without an approved creative decision.
+A heteronym is a constructed authorial identity with its own literary sensibilities. Public profiles will disclose that status. See [blank profile template](../templates/persona.md). Do not populate this registry until the owner activates creative development.

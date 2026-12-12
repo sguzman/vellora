@@ -1,22 +1,19 @@
 # Project state
 
 Date: 2026-12-12
-
-Owner: Salvador Guzman. Repository: sguzman/vellora (public).
+Repository: sguzman/vellora (public)
+Owner: Salvador Guzman
 
 ## Approved decisions
 
-- Institution: Vellora Press; repository: vellora.
-- Public fictional publishing house with multiple openly identified literary personae.
-- MIT for all Vellora-owned repository materials except final published literary works, which default to PCL 1.0 Draft 2.
-- Preserve identity and endorsement distinctions. Do not release protected drafts under MIT unintentionally.
+- Vellora Press is the fictional publishing house; openly disclosed heteronyms are part of its future literary identity.
+- MIT for Vellora-owned supporting materials and infrastructure; final published literary works default to PCL 1.0 Draft 2. Identity/endorsement rights are not granted.
+- Complete institutional bootstrap today, then stop. No populated heteronyms, books or other creative content.
 
-## Current tranche
+## Handoff
 
-C00 institutional bootstrap. Verify the repository tree and license copy before reporting completion. No creative works or personas have been approved. No website deployed, no visual identity chosen, no automated build implemented.
+C00–C04 are the bounded institutional foundation: constitution, editorial workflow, empty registries, metadata templates, licensing and production specifications. Completion is contingent on successful retrieval of the committed files. No release, website, build tooling, visual identity, manuscript, fictional universe or persona has been created.
 
-## Next bounded tranche
+Future campaigns C05–C08 are parked, not pending execution. Resume only when the owner expressly requests new work. Read README.md, ROADMAP.md and LICENSING.md, then the relevant template and editorial documents. Protected expressive drafts must stay outside public MIT paths until approved for release.
 
-C01: draft the editorial constitution and define scope and decision gates. No human action is required for the foundation; do not publish a work without owner approval.
-
-See ROADMAP.md for later campaigns.
+The PCL is a custom draft, not independently legally reviewed. No trademark registration or rights clearance is asserted. Production specs are plans, not implemented or tested software.

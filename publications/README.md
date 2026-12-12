@@ -1,7 +1,7 @@
 # Publication catalogue
 
-No published works yet.
+Published editions: none.
 
-This index and catalogue metadata are MIT. Each future release directory must include a work-specific license notice identifying precisely which expressive files are covered, the exact PCL version by default, relevant third-party notices and provenance. Do not place unreleased protected drafts in MIT-covered locations.
+This index is MIT. Future approved release directories must carry an explicit file-level or directory-level license notice, exact PCL version by default, provenance and third-party notices. See [edition template](../templates/edition.md) and [licensing policy](../LICENSING.md).
 
-A released work is not the same as an idea, a persona or a work in progress. Catalogue only approved publications; revisions receive distinct edition identifiers.
+No placeholder books, invented author entries or sample releases are present.
